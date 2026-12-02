@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html>
+  <head>
+    <meta charset="utf-8" />
+    <title>eikon parcel starter</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <link rel="stylesheet" href="scss/main.scss" />
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Lobster&display=swap" rel="stylesheet">
+  
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@200;300;400;600&display=swap" rel="stylesheet">
+  
+  
+  </head>
+  <body>
+
+  <section class="hero">
+      <h1>Ready to take off ?</h1>
+
+    <header>
+      <ul>
+        <li class="actif"><a href="#">Home</a></li>
+        <li><a href="#">About us</a></li>
+        <li><a href="#">Services</a></li>
+        <li><a href="#">Contact</a></li>
+      </ul>
+    </header>
+
+  <section class="filters">
+      <h2>start booking your flight now</h2>
+
+  <include
+  src="components/entree-double.html"
+  locals='{"etiquette1": "From", "valeur1": "Geneva", "etiquette2": "To", "valeur2": "San Francisco"}'
+  ></include>
+
+  <include
+  src="components/entree.html"
+  locals='{"etiquette": "From", "icone": "icon_calender.svg", "valeur": "31 May 2027"}'
+  ></include>
+
+  <include
+  src="components/entree.html"
+  locals='{"etiquette": "Until", "icone": "icon_calender.svg", "valeur": "15 June 2027"}'
+  ></include>
+
+  <include
+  src="components/entree.html"
+  locals='{"etiquette": "Passengers", "icone": "icon_passengers.svg", "valeur": "1"}'
+  ></include>
+
+  </section>
+
+
+    </section>
+
+
+    <script src="js/main.js" type="module"></script>
+  </body>
+</html>
+

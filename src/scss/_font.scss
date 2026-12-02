@@ -1,0 +1,51 @@
+.lobster-regular {
+  font-family: "Lobster", sans-serif;
+  font-weight: 400;
+  font-style: normal;
+}
+
+h1 {
+  font-family: "Lobster", sans-serif;
+  color: #ffff;
+  font-weight: 400;
+  font-size: 96px;
+  font-style: normal;
+}
+
+a {
+  text-decoration: none;
+  color: inherit;
+}
+
+
+ul {
+display: flex;
+flex-direction: row;
+margin: 40px;
+padding: 4px;
+background-color: rgba(0, 0, 0, 0.50);
+border-radius: 48px;
+align-items: center;
+width: fit-content;
+}
+
+li {
+  gap: 10px;
+  font-family: 'Montserrat', sans-serif;
+  font-weight: 400;
+  padding: 16px 32px;
+  border-radius: 48px;
+  color: #fff;
+  text-decoration: none;
+  list-style: none;
+  cursor: pointer;
+}
+
+li:hover {
+  background: rgba(255, 255, 255, 0.10);
+}
+
+.actif {
+  background-color: #fff;
+  color: #000;
+}
