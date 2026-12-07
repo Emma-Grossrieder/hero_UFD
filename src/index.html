@@ -19,45 +19,30 @@
   <body>
 
   <section class="hero">
+
+  <div class="cadre">
+
+
+      <div class="nav">
+
+        <ul>
+          <li class="actif"><a href="#">Home</a></li>
+          <li><a href="#">About us</a></li>
+          <li><a href="#">Services</a></li>
+          <li><a href="#">Contact</a></li>
+        </ul>
+
+      </div>
+
+     <div class="content">
       <h1>Ready to take off ?</h1>
+      <div class="filters"></div>
+    </div>
 
-    <header>
-      <ul>
-        <li class="actif"><a href="#">Home</a></li>
-        <li><a href="#">About us</a></li>
-        <li><a href="#">Services</a></li>
-        <li><a href="#">Contact</a></li>
-      </ul>
-    </header>
+  </div>
 
-  <section class="filters">
-      <h2>start booking your flight now</h2>
-
-  <include
-  src="components/entree-double.html"
-  locals='{"etiquette1": "From", "valeur1": "Geneva", "etiquette2": "To", "valeur2": "San Francisco"}'
-  ></include>
-
-  <include
-  src="components/entree.html"
-  locals='{"etiquette": "From", "icone": "icon_calender.svg", "valeur": "31 May 2027"}'
-  ></include>
-
-  <include
-  src="components/entree.html"
-  locals='{"etiquette": "Until", "icone": "icon_calender.svg", "valeur": "15 June 2027"}'
-  ></include>
-
-  <include
-  src="components/entree.html"
-  locals='{"etiquette": "Passengers", "icone": "icon_passengers.svg", "valeur": "1"}'
-  ></include>
-
-  </section>
-
-
-    </section>
-
+</section>
+  
 
     <script src="js/main.js" type="module"></script>
   </body>
